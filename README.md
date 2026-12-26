@@ -227,7 +227,7 @@ npm run dist:win
 | # | الاسم — Name | الدور — Role | GitHub |
 |:---:|---|---|:---:|
 | 1 | **Yahia Azab** | ⚙️ Backend, Testing & AI | [![GitHub](https://img.shields.io/badge/GitHub-YahiaAzab111-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YahiaAzab111) |
-| 2 | **Nour Ghaly** | ⚙️ Backend, Testing & AI | _يُضاف لاحقًا_ |
+| 2 | **Nour Ghaly** | ⚙️ Backend, Testing & AI | [![GitHub](https://img.shields.io/badge/GitHub-Nour--Ghaly-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nour-Ghaly) |
 | 3 | **Mariam Amer** | 🗄️ Database | _يُضاف لاحقًا_ |
 | 4 | **Alaa Salah El-Din** | 🎨 Frontend | _يُضاف لاحقًا_ |
 | 5 | **Samaa Ashraf** | 📊 Data Analysis & AI | _يُضاف لاحقًا_ |
