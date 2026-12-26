@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="How it works flow">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#071a33"/><stop offset=".5" stop-color="#0d3b66"/><stop offset="1" stop-color="#071a33"/>
+      <animate attributeName="x1" values="0;.3;0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9930a"/><stop offset=".5" stop-color="#fff0b3"/><stop offset="1" stop-color="#f5c542"/>
+      <animate attributeName="x1" values="-1;0;-1" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1;0" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="230" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="230" rx="24" fill="none" stroke="#f5c542" stroke-width="2.5" opacity=".75"/>
+
+  <!-- moving pulse along the path -->
+  <line x1="120" y1="92" x2="1080" y2="92" stroke="#39c2d7" stroke-width="4" stroke-dasharray="10 12" opacity=".7">
+    <animate attributeName="stroke-dashoffset" values="220;0" dur="4s" repeatCount="indefinite"/>
+  </line>
+  <circle r="10" fill="#f5c542">
+    <animate attributeName="cx" values="120;1080;120" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="92;92;92" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;.2;1" keyTimes="0;.45;.55;1" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <!-- step template repeated -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3s" repeatCount="indefinite"/>
+      <circle cx="120" cy="92" r="46" fill="#0a2547" stroke="url(#gold)" stroke-width="4"/>
+      <text x="120" y="108" font-size="40">📝</text>
+      <text x="120" y="172" font-size="20" font-weight="800" fill="#ffffff">Google Form</text>
+      <text x="120" y="198" font-size="16" fill="#9fc3e8">تسجيل الطلاب</text>
+    </g>
+    <text x="240" y="104" font-size="34" fill="#f5c542" font-weight="900">➜<animate attributeName="opacity" values=".25;1;.25" dur="1.8s" repeatCount="indefinite"/></text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -8;0 0;0 -8" dur="3s" repeatCount="indefinite"/>
+      <circle cx="360" cy="92" r="46" fill="#0a2547" stroke="#39c2d7" stroke-width="4"/>
+      <text x="360" y="108" font-size="40">📊</text>
+      <text x="360" y="172" font-size="20" font-weight="800" fill="#ffffff">Excel Sheets</text>
+      <text x="360" y="198" font-size="16" fill="#9fc3e8">رفع الشيتات</text>
+    </g>
+    <text x="480" y="104" font-size="34" fill="#f5c542" font-weight="900">➜<animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3.4s" repeatCount="indefinite"/>
+      <circle cx="600" cy="92" r="46" fill="#0a2547" stroke="url(#gold)" stroke-width="4"/>
+      <text x="600" y="108" font-size="40">🪪</text>
+      <text x="600" y="172" font-size="20" font-weight="800" fill="#ffffff">Student Cards</text>
+      <text x="600" y="198" font-size="16" fill="#9fc3e8">كارنيهات QR</text>
+    </g>
+    <text x="720" y="104" font-size="34" fill="#f5c542" font-weight="900">➜<animate attributeName="opacity" values=".25;1;.25" dur="1.8s" repeatCount="indefinite"/></text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -8;0 0;0 -8" dur="3.4s" repeatCount="indefinite"/>
+      <circle cx="840" cy="92" r="46" fill="#0a2547" stroke="#2ee6a8" stroke-width="4"/>
+      <text x="840" y="108" font-size="40">🔫</text>
+      <text x="840" y="172" font-size="20" font-weight="800" fill="#ffffff">USB Scan</text>
+      <text x="840" y="198" font-size="16" fill="#9fc3e8">أخذ الحضور</text>
+    </g>
+    <text x="960" y="104" font-size="34" fill="#f5c542" font-weight="900">➜<animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3s" repeatCount="indefinite"/>
+      <circle cx="1080" cy="92" r="46" fill="#0a2547" stroke="url(#gold)" stroke-width="4"/>
+      <text x="1080" y="108" font-size="40">📈</text>
+      <text x="1080" y="172" font-size="20" font-weight="800" fill="#ffffff">Reports</text>
+      <text x="1080" y="198" font-size="16" fill="#9fc3e8">تقارير وغياب</text>
+    </g>
+  </g>
+</svg>
