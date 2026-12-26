@@ -175,6 +175,12 @@ npm run dist:win
 | 6 | Nourhan Youssef | UI/UX |
 | 7 | Rokaya Abdel Tawab | Frontend |
 
+<div align="center">
+
+**تحت إشراف د. رحاب السواح — Supervised by Dr. Rehab El-Sawah** 🎓
+
+</div>
+
 ---
 
 ## 🔒 الخصوصية — Privacy
