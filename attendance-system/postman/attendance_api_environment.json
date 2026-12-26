@@ -1,0 +1,25 @@
+{
+	"id": "attendance-env-local",
+	"name": "Attendance System (Local Dev)",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "http://127.0.0.1:8000",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "device_token",
+			"value": "your_device_token_here",
+			"type": "secret",
+			"enabled": true
+		},
+		{
+			"key": "session_id",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment"
+}

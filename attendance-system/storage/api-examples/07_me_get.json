@@ -1,0 +1,23 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "http:\/\/127.0.0.1:8000\/api\/me",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": null
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "user": {
+                "id": "f5c600cc-c84c-48fb-83ac-15ef1ed60fe5",
+                "name": "أ.د. محمد مصطفى",
+                "role": "doctor",
+                "created_at": "2026-11-20T15:40:33.000000Z",
+                "updated_at": "2026-11-20T15:40:33.000000Z"
+            }
+        }
+    }
+}

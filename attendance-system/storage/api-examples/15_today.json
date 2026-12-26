@@ -1,0 +1,89 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "http:\/\/127.0.0.1:8000\/api\/today?date=2026-09-21",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": null
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "date": "2026-09-21",
+            "weekday": "mon",
+            "weekday_arabic": "الإثنين",
+            "is_holiday": false,
+            "sessions": [
+                {
+                    "id": "883d7576-a890-4cce-89ee-4f6296a72dae",
+                    "schedule_id": "6d913c45-ab2f-49de-a716-e75aff1f293d",
+                    "date": "2026-09-21",
+                    "status": "scheduled",
+                    "opened_at": null,
+                    "closed_at": null,
+                    "late_after_minutes": null,
+                    "created_at": "2026-11-20T15:53:38.000000Z",
+                    "updated_at": "2026-11-20T15:53:38.000000Z",
+                    "deleted_at": null,
+                    "schedule": {
+                        "id": "6d913c45-ab2f-49de-a716-e75aff1f293d",
+                        "offering_id": "3fa3d8e7-46b3-4323-a1e2-9782123ed9d7",
+                        "type": "lecture",
+                        "instructor_id": "f5c600cc-c84c-48fb-83ac-15ef1ed60fe5",
+                        "room_id": "6d62898e-6709-4d3c-adf7-cd08432946d0",
+                        "weekday": "mon",
+                        "start_time": "09:00",
+                        "end_time": "11:00",
+                        "academic_levels": [
+                            2
+                        ],
+                        "created_at": "2026-11-20T15:53:37.000000Z",
+                        "updated_at": "2026-11-20T15:53:37.000000Z",
+                        "deleted_at": null,
+                        "offering": {
+                            "id": "3fa3d8e7-46b3-4323-a1e2-9782123ed9d7",
+                            "course_id": "8d26216a-d14d-47fb-863e-75429243291f",
+                            "term_id": "25ccf423-74a4-4265-adc9-558b94471dc4",
+                            "created_at": "2026-11-20T15:53:37.000000Z",
+                            "updated_at": "2026-11-20T15:53:37.000000Z",
+                            "deleted_at": null,
+                            "course": {
+                                "id": "8d26216a-d14d-47fb-863e-75429243291f",
+                                "code": "CS202",
+                                "name": "تراكيب بيانات",
+                                "department_id": null,
+                                "created_at": "2026-11-20T15:53:37.000000Z",
+                                "updated_at": "2026-11-20T15:53:37.000000Z",
+                                "deleted_at": null
+                            }
+                        },
+                        "room": {
+                            "id": "6d62898e-6709-4d3c-adf7-cd08432946d0",
+                            "name": "مدرج 2",
+                            "type": null,
+                            "capacity": null,
+                            "created_at": "2026-11-20T15:53:37.000000Z",
+                            "updated_at": "2026-11-20T15:53:37.000000Z",
+                            "deleted_at": null
+                        },
+                        "departments": [
+                            {
+                                "id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                                "name": "حاسبات",
+                                "created_at": "2026-11-20T15:40:33.000000Z",
+                                "updated_at": "2026-11-20T15:40:33.000000Z",
+                                "deleted_at": null,
+                                "pivot": {
+                                    "schedule_id": "6d913c45-ab2f-49de-a716-e75aff1f293d",
+                                    "department_id": "912dd8d1-8ec4-4f19-8618-c391de08ff20"
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

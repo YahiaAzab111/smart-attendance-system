@@ -1,0 +1,32 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "http:\/\/127.0.0.1:8000\/api\/terms",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": {
+            "year": 2026,
+            "term_name": "ربيع 2026",
+            "start_date": "2026-02-01",
+            "end_date": "2026-06-30"
+        }
+    },
+    "response": {
+        "status": 201,
+        "body": {
+            "message": "تم إضافة الفصل الدراسي بنجاح.",
+            "data": {
+                "id": "db5bc3b9-6384-45b6-a412-c29a6a2b1d62",
+                "year": 2026,
+                "term_name": "ربيع 2026",
+                "start_date": "2026-02-01",
+                "end_date": "2026-06-30",
+                "is_current": false,
+                "updated_at": "2026-11-20T15:53:36.000000Z",
+                "created_at": "2026-11-20T15:53:36.000000Z"
+            }
+        }
+    }
+}

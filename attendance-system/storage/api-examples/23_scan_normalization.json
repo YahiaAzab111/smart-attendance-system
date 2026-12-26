@@ -1,0 +1,507 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "http:\/\/127.0.0.1:8000\/api\/sessions\/39639ad3-f647-474d-aaa6-563ced56496e\/scan",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": {
+            "code": " ٢٠٢٤٠٠٠٢ "
+        }
+    },
+    "response": {
+        "status": 500,
+        "body": {
+            "message": "SQLSTATE[23000]: Integrity constraint violation: 19 CHECK constraint failed: excuse_note IS NULL OR status = 'absent' (Connection: sqlite, Database: D:\\xampp\\htdocs\\attendance-system\\database\\database.sqlite, SQL: update \"records_attendance\" set \"status\" = present, \"scanned_at\" = 2026-11-20 17:53:38, \"method\" = qr, \"updated_at\" = 2026-11-20 17:53:38 where \"id\" = 014822c2-ef1d-49a6-855a-76fa84bfe7e9)",
+            "exception": "Illuminate\\Database\\QueryException",
+            "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Connection.php",
+            "line": 838,
+            "trace": [
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Connection.php",
+                    "line": 794,
+                    "function": "runQueryCallback",
+                    "class": "Illuminate\\Database\\Connection",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Connection.php",
+                    "line": 597,
+                    "function": "run",
+                    "class": "Illuminate\\Database\\Connection",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Connection.php",
+                    "line": 549,
+                    "function": "affectingStatement",
+                    "class": "Illuminate\\Database\\Connection",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Query\\Builder.php",
+                    "line": 4238,
+                    "function": "update",
+                    "class": "Illuminate\\Database\\Connection",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Eloquent\\Builder.php",
+                    "line": 1266,
+                    "function": "update",
+                    "class": "Illuminate\\Database\\Query\\Builder",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Eloquent\\Model.php",
+                    "line": 1316,
+                    "function": "update",
+                    "class": "Illuminate\\Database\\Eloquent\\Builder",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Eloquent\\Model.php",
+                    "line": 1233,
+                    "function": "performUpdate",
+                    "class": "Illuminate\\Database\\Eloquent\\Model",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Eloquent\\Model.php",
+                    "line": 1090,
+                    "function": "save",
+                    "class": "Illuminate\\Database\\Eloquent\\Model",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\app\\Services\\AttendanceService.php",
+                    "line": 138,
+                    "function": "update",
+                    "class": "Illuminate\\Database\\Eloquent\\Model",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Concerns\\ManagesTransactions.php",
+                    "line": 35,
+                    "function": "{closure:App\\Services\\AttendanceService::scan():113}",
+                    "class": "App\\Services\\AttendanceService",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\DatabaseManager.php",
+                    "line": 491,
+                    "function": "transaction",
+                    "class": "Illuminate\\Database\\Connection",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Support\\Facades\\Facade.php",
+                    "line": 363,
+                    "function": "__call",
+                    "class": "Illuminate\\Database\\DatabaseManager",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\app\\Services\\AttendanceService.php",
+                    "line": 113,
+                    "function": "__callStatic",
+                    "class": "Illuminate\\Support\\Facades\\Facade",
+                    "type": "::"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\app\\Http\\Controllers\\Api\\SessionController.php",
+                    "line": 99,
+                    "function": "scan",
+                    "class": "App\\Services\\AttendanceService",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\ControllerDispatcher.php",
+                    "line": 46,
+                    "function": "scan",
+                    "class": "App\\Http\\Controllers\\Api\\SessionController",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php",
+                    "line": 265,
+                    "function": "dispatch",
+                    "class": "Illuminate\\Routing\\ControllerDispatcher",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php",
+                    "line": 211,
+                    "function": "runController",
+                    "class": "Illuminate\\Routing\\Route",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+                    "line": 822,
+                    "function": "run",
+                    "class": "Illuminate\\Routing\\Route",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 180,
+                    "function": "{closure:Illuminate\\Routing\\Router::runRouteWithinStack():821}",
+                    "class": "Illuminate\\Routing\\Router",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\app\\Http\\Middleware\\EnsureDeviceToken.php",
+                    "line": 31,
+                    "function": "{closure:Illuminate\\Pipeline\\Pipeline::prepareDestination():178}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "App\\Http\\Middleware\\EnsureDeviceToken",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php",
+                    "line": 50,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Routing\\Middleware\\SubstituteBindings",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 137,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+                    "line": 821,
+                    "function": "then",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+                    "line": 800,
+                    "function": "runRouteWithinStack",
+                    "class": "Illuminate\\Routing\\Router",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+                    "line": 764,
+                    "function": "runRoute",
+                    "class": "Illuminate\\Routing\\Router",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php",
+                    "line": 753,
+                    "function": "dispatchToRoute",
+                    "class": "Illuminate\\Routing\\Router",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+                    "line": 200,
+                    "function": "dispatch",
+                    "class": "Illuminate\\Routing\\Router",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 180,
+                    "function": "{closure:Illuminate\\Foundation\\Http\\Kernel::dispatchToRouter():197}",
+                    "class": "Illuminate\\Foundation\\Http\\Kernel",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php",
+                    "line": 21,
+                    "function": "{closure:Illuminate\\Pipeline\\Pipeline::prepareDestination():178}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php",
+                    "line": 31,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php",
+                    "line": 21,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php",
+                    "line": 51,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Http\\Middleware\\TrimStrings",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePostSize.php",
+                    "line": 27,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Http\\Middleware\\ValidatePostSize",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php",
+                    "line": 109,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php",
+                    "line": 74,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Http\\Middleware\\HandleCors",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php",
+                    "line": 58,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Http\\Middleware\\TrustProxies",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks.php",
+                    "line": 22,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePathEncoding.php",
+                    "line": 26,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 219,
+                    "function": "handle",
+                    "class": "Illuminate\\Http\\Middleware\\ValidatePathEncoding",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php",
+                    "line": 137,
+                    "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+                    "line": 175,
+                    "function": "then",
+                    "class": "Illuminate\\Pipeline\\Pipeline",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php",
+                    "line": 144,
+                    "function": "sendRequestThroughRouter",
+                    "class": "Illuminate\\Foundation\\Http\\Kernel",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php",
+                    "line": 1207,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Http\\Kernel",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\app\\Console\\Commands\\GenerateApiExamples.php",
+                    "line": 178,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Application",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\app\\Console\\Commands\\GenerateApiExamples.php",
+                    "line": 116,
+                    "function": "callApi",
+                    "class": "App\\Console\\Commands\\GenerateApiExamples",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\app\\Console\\Commands\\GenerateApiExamples.php",
+                    "line": 134,
+                    "function": "{closure:App\\Console\\Commands\\GenerateApiExamples::handle():116}",
+                    "class": "App\\Console\\Commands\\GenerateApiExamples",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php",
+                    "line": 36,
+                    "function": "handle",
+                    "class": "App\\Console\\Commands\\GenerateApiExamples",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Util.php",
+                    "line": 43,
+                    "function": "{closure:Illuminate\\Container\\BoundMethod::call():35}",
+                    "class": "Illuminate\\Container\\BoundMethod",
+                    "type": "::"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php",
+                    "line": 96,
+                    "function": "unwrapIfClosure",
+                    "class": "Illuminate\\Container\\Util",
+                    "type": "::"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php",
+                    "line": 35,
+                    "function": "callBoundMethod",
+                    "class": "Illuminate\\Container\\BoundMethod",
+                    "type": "::"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Container.php",
+                    "line": 799,
+                    "function": "call",
+                    "class": "Illuminate\\Container\\BoundMethod",
+                    "type": "::"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Command.php",
+                    "line": 211,
+                    "function": "call",
+                    "class": "Illuminate\\Container\\Container",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\symfony\\console\\Command\\Command.php",
+                    "line": 341,
+                    "function": "execute",
+                    "class": "Illuminate\\Console\\Command",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Console\\Command.php",
+                    "line": 180,
+                    "function": "run",
+                    "class": "Symfony\\Component\\Console\\Command\\Command",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\symfony\\console\\Application.php",
+                    "line": 1125,
+                    "function": "run",
+                    "class": "Illuminate\\Console\\Command",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\symfony\\console\\Application.php",
+                    "line": 357,
+                    "function": "doRunCommand",
+                    "class": "Symfony\\Component\\Console\\Application",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\symfony\\console\\Application.php",
+                    "line": 196,
+                    "function": "doRun",
+                    "class": "Symfony\\Component\\Console\\Application",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console\\Kernel.php",
+                    "line": 198,
+                    "function": "run",
+                    "class": "Symfony\\Component\\Console\\Application",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php",
+                    "line": 1235,
+                    "function": "handle",
+                    "class": "Illuminate\\Foundation\\Console\\Kernel",
+                    "type": "->"
+                },
+                {
+                    "file": "D:\\xampp\\htdocs\\attendance-system\\artisan",
+                    "line": 16,
+                    "function": "handleCommand",
+                    "class": "Illuminate\\Foundation\\Application",
+                    "type": "->"
+                }
+            ]
+        }
+    }
+}

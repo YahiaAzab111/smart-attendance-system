@@ -1,0 +1,29 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "http:\/\/127.0.0.1:8000\/api\/holidays",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": {
+            "from_date": "2026-10-06",
+            "to_date": "2026-10-06",
+            "reason": "إجازة أكتوبر"
+        }
+    },
+    "response": {
+        "status": 201,
+        "body": {
+            "message": "تم إضافة الإجازة بنجاح.",
+            "data": {
+                "id": "3e14ec46-b6d6-4997-931f-26cce6bd621b",
+                "from_date": "2026-10-06",
+                "to_date": "2026-10-06",
+                "reason": "إجازة أكتوبر",
+                "updated_at": "2026-11-20T15:53:38.000000Z",
+                "created_at": "2026-11-20T15:53:38.000000Z"
+            }
+        }
+    }
+}

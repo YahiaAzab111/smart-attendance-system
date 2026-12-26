@@ -1,0 +1,20 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "http:\/\/127.0.0.1:8000\/api\/sessions\/39639ad3-f647-474d-aaa6-563ced56496e\/scan",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": {
+            "code": "20240001"
+        }
+    },
+    "response": {
+        "status": 422,
+        "body": {
+            "message": "الطالب ده اتسجّل حضوره في الجلسة دي قبل كده.",
+            "code": "ALREADY_SCANNED"
+        }
+    }
+}

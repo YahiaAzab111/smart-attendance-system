@@ -1,0 +1,73 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "http:\/\/127.0.0.1:8000\/api\/courses\/32658e32-e90c-42b4-b199-88a7dd8036e4\/report",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": null
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "course": {
+                "code": "CS101",
+                "name": "مقدمة في الحاسبات",
+                "term": "خريف 2026"
+            },
+            "summary": {
+                "total_sessions": 1,
+                "students_count": 4,
+                "average_attendance": 25,
+                "below_75_count": 3
+            },
+            "data": [
+                {
+                    "student_id": "0a1ebdd2-ea29-4287-9c44-949df3d83ee4",
+                    "university_id": "20240001",
+                    "name": "أحمد محمود",
+                    "academic_level": 2,
+                    "specialization": "حاسبات",
+                    "present_count": 1,
+                    "late_count": 0,
+                    "absent_count": 0,
+                    "attendance_percentage": 100
+                },
+                {
+                    "student_id": "aff1f3c4-ee92-446d-bf65-17871b5f1b77",
+                    "university_id": "20240002",
+                    "name": "فاطمة علي",
+                    "academic_level": 2,
+                    "specialization": "حاسبات",
+                    "present_count": 0,
+                    "late_count": 0,
+                    "absent_count": 1,
+                    "attendance_percentage": 0
+                },
+                {
+                    "student_id": "8bb50f57-e925-4906-be9d-8c14b8a592d2",
+                    "university_id": "20240010",
+                    "name": "نور الهدى محمد",
+                    "academic_level": 2,
+                    "specialization": "حاسبات",
+                    "present_count": 0,
+                    "late_count": 0,
+                    "absent_count": 1,
+                    "attendance_percentage": 0
+                },
+                {
+                    "student_id": "ba8d888c-8a74-415f-bd3a-a1bb2e6fd5a8",
+                    "university_id": "20240011",
+                    "name": "سارة أحمد",
+                    "academic_level": 2,
+                    "specialization": "حاسبات",
+                    "present_count": 0,
+                    "late_count": 0,
+                    "absent_count": 1,
+                    "attendance_percentage": 0
+                }
+            ]
+        }
+    }
+}

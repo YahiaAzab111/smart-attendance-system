@@ -1,0 +1,24 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "\/api\/schedule\/import",
+        "body": {
+            "file": "schedule_ok.xlsx"
+        }
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "has_errors": false,
+            "dry_run": false,
+            "message": "تم استيراد الملف بنجاح.",
+            "slots_count": 1,
+            "total_rows": 1,
+            "warnings": [
+                "السطر 2: هيتم إضافة مادة جديدة 'تراكيب بيانات'.",
+                "السطر 2: هيتم إضافة قاعة جديدة 'مدرج 2'."
+            ],
+            "errors": []
+        }
+    }
+}

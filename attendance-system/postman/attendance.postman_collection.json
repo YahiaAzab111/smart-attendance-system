@@ -1,0 +1,303 @@
+{
+  "info": {
+    "name": "University Attendance System API (v2)",
+    "description": "Postman Collection for University Attendance System - Offline Backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "00 - Setup",
+      "item": [
+        {
+          "name": "Setup Status",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/setup/status"
+          }
+        },
+        {
+          "name": "Initial Setup (First Coordinator)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"د. زهراء علي\",\n  \"email\": \"zahraa.ali@univ.edu\",\n  \"password\": \"password\"\n}"
+            },
+            "url": "{{base_url}}/setup"
+          }
+        }
+      ]
+    },
+    {
+      "name": "01 - Auth",
+      "item": [
+        {
+          "name": "Login (Coordinator)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "var jsonData = pm.response.json();",
+                  "if (jsonData && jsonData.data && jsonData.data.token) {",
+                  "    pm.environment.set(\"token\", jsonData.data.token);",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{coordinator_email}}\",\n  \"password\": \"{{coordinator_password}}\"\n}"
+            },
+            "url": "{{base_url}}/auth/login"
+          }
+        },
+        {
+          "name": "Current User (Me)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/auth/me"
+          }
+        },
+        {
+          "name": "Change Password",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"current_password\": \"password\",\n  \"new_password\": \"newPassword123\"\n}"
+            },
+            "url": "{{base_url}}/auth/change-password"
+          }
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "url": "{{base_url}}/auth/logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "02 - Doctor & TA (Personal)",
+      "item": [
+        {
+          "name": "My Today Sessions",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/my/today"
+          }
+        },
+        {
+          "name": "My Weekly Schedule",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/my/schedule"
+          }
+        },
+        {
+          "name": "My Courses",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/my/courses"
+          }
+        },
+        {
+          "name": "Generate Sessions For Date",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"date\": \"2026-11-14\"\n}"
+            },
+            "url": "{{base_url}}/sessions/generate"
+          }
+        }
+      ]
+    },
+    {
+      "name": "03 - Coordinator - Staff",
+      "item": [
+        {
+          "name": "List Staff",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/staff"
+          }
+        },
+        {
+          "name": "Add Staff Member",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"م. سيف الدين طارق\",\n  \"email\": \"seif@univ.edu\",\n  \"password\": \"password\",\n  \"role\": \"teaching_assistant\",\n  \"is_coordinator\": false\n}"
+            },
+            "url": "{{base_url}}/staff"
+          }
+        }
+      ]
+    },
+    {
+      "name": "04 - Coordinator - Reference Data",
+      "item": [
+        {
+          "name": "List Departments",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/departments"
+          }
+        },
+        {
+          "name": "Create Department",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"الذكاء الاصطناعي\"\n}"
+            },
+            "url": "{{base_url}}/departments"
+          }
+        },
+        {
+          "name": "List Rooms",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/rooms"
+          }
+        },
+        {
+          "name": "List Terms",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/terms"
+          }
+        },
+        {
+          "name": "List Courses",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/courses"
+          }
+        },
+        {
+          "name": "List Course Offerings",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/offerings"
+          }
+        }
+      ]
+    },
+    {
+      "name": "05 - Coordinator - Students & Cards",
+      "item": [
+        {
+          "name": "List Students",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/students"
+          }
+        },
+        {
+          "name": "List Cards",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/cards?status=active"
+          }
+        },
+        {
+          "name": "Get Student Card Data (For Print)",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/students/{{student_id}}/card"
+          }
+        },
+        {
+          "name": "Get Card QR SVG",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/students/{{student_id}}/card/qr.svg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "06 - Coordinator - Course Enrollments",
+      "item": [
+        {
+          "name": "List Offering Enrollments",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/offerings/{{offering_id}}/enrollments"
+          }
+        }
+      ]
+    },
+    {
+      "name": "07 - Coordinator - Schedule",
+      "item": [
+        {
+          "name": "List Schedule Slots",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/schedule"
+          }
+        }
+      ]
+    },
+    {
+      "name": "08 - Templates",
+      "item": [
+        {
+          "name": "Download Students Template",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/imports/templates/students"
+          }
+        },
+        {
+          "name": "Download Schedule Template",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/imports/templates/schedule"
+          }
+        }
+      ]
+    }
+  ]
+}

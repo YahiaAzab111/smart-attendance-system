@@ -1,0 +1,28 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "http:\/\/127.0.0.1:8000\/api\/terms\/25ccf423-74a4-4265-adc9-558b94471dc4\/make-current",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": null
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "message": "تم تحديد الفصل الدراسي ده كالفصل الحالي.",
+            "data": {
+                "id": "25ccf423-74a4-4265-adc9-558b94471dc4",
+                "year": 2026,
+                "term_name": "خريف 2026",
+                "start_date": "2026-09-15",
+                "end_date": "2027-01-31",
+                "is_current": false,
+                "created_at": "2026-11-20T15:40:33.000000Z",
+                "updated_at": "2026-11-20T15:53:36.000000Z",
+                "deleted_at": null
+            }
+        }
+    }
+}

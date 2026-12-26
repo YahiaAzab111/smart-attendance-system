@@ -1,0 +1,177 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "http:\/\/127.0.0.1:8000\/api\/sessions\/39639ad3-f647-474d-aaa6-563ced56496e\/records",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": null
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "current_page": 1,
+            "data": [
+                {
+                    "id": "014822c2-ef1d-49a6-855a-76fa84bfe7e9",
+                    "student_id": "aff1f3c4-ee92-446d-bf65-17871b5f1b77",
+                    "session_id": "39639ad3-f647-474d-aaa6-563ced56496e",
+                    "status": "absent",
+                    "scanned_at": null,
+                    "method": "manual",
+                    "excuse_note": "عذر طبي معتمد",
+                    "modified_by": null,
+                    "created_at": "2026-11-20T15:40:33.000000Z",
+                    "updated_at": "2026-11-20T15:40:36.000000Z",
+                    "deleted_at": null,
+                    "student": {
+                        "id": "aff1f3c4-ee92-446d-bf65-17871b5f1b77",
+                        "university_id": "20240002",
+                        "name": "فاطمة علي",
+                        "email": null,
+                        "department_id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                        "academic_level": 2,
+                        "enrollment_status": "active",
+                        "created_at": "2026-11-20T15:40:33.000000Z",
+                        "updated_at": "2026-11-20T15:40:33.000000Z",
+                        "deleted_at": null,
+                        "department": {
+                            "id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                            "name": "حاسبات",
+                            "created_at": "2026-11-20T15:40:33.000000Z",
+                            "updated_at": "2026-11-20T15:40:33.000000Z",
+                            "deleted_at": null
+                        }
+                    }
+                },
+                {
+                    "id": "c1817e7e-df1d-4c61-a028-850ce106fdc1",
+                    "student_id": "8bb50f57-e925-4906-be9d-8c14b8a592d2",
+                    "session_id": "39639ad3-f647-474d-aaa6-563ced56496e",
+                    "status": "absent",
+                    "scanned_at": null,
+                    "method": null,
+                    "excuse_note": null,
+                    "modified_by": null,
+                    "created_at": "2026-11-20T15:53:38.000000Z",
+                    "updated_at": "2026-11-20T15:53:38.000000Z",
+                    "deleted_at": null,
+                    "student": {
+                        "id": "8bb50f57-e925-4906-be9d-8c14b8a592d2",
+                        "university_id": "20240010",
+                        "name": "نور الهدى محمد",
+                        "email": null,
+                        "department_id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                        "academic_level": 2,
+                        "enrollment_status": "active",
+                        "created_at": "2026-11-20T15:40:36.000000Z",
+                        "updated_at": "2026-11-20T15:40:36.000000Z",
+                        "deleted_at": null,
+                        "department": {
+                            "id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                            "name": "حاسبات",
+                            "created_at": "2026-11-20T15:40:33.000000Z",
+                            "updated_at": "2026-11-20T15:40:33.000000Z",
+                            "deleted_at": null
+                        }
+                    }
+                },
+                {
+                    "id": "ce64765b-8b77-48f9-b6f2-908e997298ed",
+                    "student_id": "ba8d888c-8a74-415f-bd3a-a1bb2e6fd5a8",
+                    "session_id": "39639ad3-f647-474d-aaa6-563ced56496e",
+                    "status": "absent",
+                    "scanned_at": null,
+                    "method": null,
+                    "excuse_note": null,
+                    "modified_by": null,
+                    "created_at": "2026-11-20T15:53:38.000000Z",
+                    "updated_at": "2026-11-20T15:53:38.000000Z",
+                    "deleted_at": null,
+                    "student": {
+                        "id": "ba8d888c-8a74-415f-bd3a-a1bb2e6fd5a8",
+                        "university_id": "20240011",
+                        "name": "سارة أحمد",
+                        "email": null,
+                        "department_id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                        "academic_level": 2,
+                        "enrollment_status": "active",
+                        "created_at": "2026-11-20T15:40:36.000000Z",
+                        "updated_at": "2026-11-20T15:40:36.000000Z",
+                        "deleted_at": null,
+                        "department": {
+                            "id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                            "name": "حاسبات",
+                            "created_at": "2026-11-20T15:40:33.000000Z",
+                            "updated_at": "2026-11-20T15:40:33.000000Z",
+                            "deleted_at": null
+                        }
+                    }
+                },
+                {
+                    "id": "18dbb582-770a-49f6-8a78-6811b24a8a7d",
+                    "student_id": "0a1ebdd2-ea29-4287-9c44-949df3d83ee4",
+                    "session_id": "39639ad3-f647-474d-aaa6-563ced56496e",
+                    "status": "present",
+                    "scanned_at": "2026-11-20T15:53:38.000000Z",
+                    "method": "qr",
+                    "excuse_note": null,
+                    "modified_by": null,
+                    "created_at": "2026-11-20T15:53:38.000000Z",
+                    "updated_at": "2026-11-20T15:53:38.000000Z",
+                    "deleted_at": null,
+                    "student": {
+                        "id": "0a1ebdd2-ea29-4287-9c44-949df3d83ee4",
+                        "university_id": "20240001",
+                        "name": "أحمد محمود",
+                        "email": null,
+                        "department_id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                        "academic_level": 2,
+                        "enrollment_status": "active",
+                        "created_at": "2026-11-20T15:40:33.000000Z",
+                        "updated_at": "2026-11-20T15:40:33.000000Z",
+                        "deleted_at": null,
+                        "department": {
+                            "id": "912dd8d1-8ec4-4f19-8618-c391de08ff20",
+                            "name": "حاسبات",
+                            "created_at": "2026-11-20T15:40:33.000000Z",
+                            "updated_at": "2026-11-20T15:40:33.000000Z",
+                            "deleted_at": null
+                        }
+                    }
+                }
+            ],
+            "first_page_url": "http:\/\/127.0.0.1:8000\/api\/sessions\/39639ad3-f647-474d-aaa6-563ced56496e\/records?page=1",
+            "from": 1,
+            "last_page": 1,
+            "last_page_url": "http:\/\/127.0.0.1:8000\/api\/sessions\/39639ad3-f647-474d-aaa6-563ced56496e\/records?page=1",
+            "links": [
+                {
+                    "url": null,
+                    "label": "&laquo; Previous",
+                    "page": null,
+                    "active": false
+                },
+                {
+                    "url": "http:\/\/127.0.0.1:8000\/api\/sessions\/39639ad3-f647-474d-aaa6-563ced56496e\/records?page=1",
+                    "label": "1",
+                    "page": 1,
+                    "active": true
+                },
+                {
+                    "url": null,
+                    "label": "Next &raquo;",
+                    "page": null,
+                    "active": false
+                }
+            ],
+            "next_page_url": null,
+            "path": "http:\/\/127.0.0.1:8000\/api\/sessions\/39639ad3-f647-474d-aaa6-563ced56496e\/records",
+            "per_page": 50,
+            "prev_page_url": null,
+            "to": 4,
+            "total": 4
+        }
+    }
+}

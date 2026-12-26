@@ -1,0 +1,188 @@
+.cards-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: start;
+}
+.cards-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.cards-panel__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.cards-panel__title {
+  font-size: 1.35rem; font-weight: 800; margin: 0;
+  border-bottom: 2px solid var(--gold); padding-bottom: .25rem; align-self: flex-start;
+}
+.cards-toolbar { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+/* تبويبات الاختيار */
+.cards-tabs { display: flex; gap: .5rem; }
+.cards-tabs__tab {
+  flex: 1; font-family: inherit; font-weight: 700; padding: .5rem;
+  background: var(--surface); color: var(--navy);
+  border: 1px solid var(--navy); border-radius: 10px;
+}
+.cards-tabs__tab[aria-selected='true'] { background: var(--navy); color: #fff; }
+.cards-picker__row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+
+.cards-check { display: flex; align-items: center; gap: .5rem; font-weight: 700; }
+.cards-list { list-style: none; margin: 0; padding: 0; max-height: 340px; overflow-y: auto; }
+.cards-list li { border-top: 1px solid var(--border); }
+.cards-list__row { display: flex; align-items: center; gap: .75rem; padding: .55rem .25rem; cursor: pointer; }
+.cards-list__avatar {
+  width: 30px; height: 30px; border-radius: 50%; background: var(--gold-soft);
+  display: grid; place-items: center; font-weight: 700; flex: none;
+}
+.cards-list__name { font-weight: 700; flex: 1; }
+.cards-list__code { color: var(--pending); font-size: .85rem; direction: ltr; }
+.cards-list__empty { text-align: center; color: var(--pending); padding: 1rem; }
+
+/* وجه وضهر */
+.cards-sides { display: inline-flex; align-self: center; border: 1px solid var(--navy); border-radius: 10px; overflow: hidden; }
+.cards-sides button { font-family: inherit; font-weight: 700; border: 0; background: var(--surface); color: var(--navy); padding: .35rem 1.5rem; }
+.cards-sides button[aria-pressed='true'] { background: var(--navy); color: #fff; }
+
+/* الكارنيه */
+.flip-card { width: 100%; aspect-ratio: 88.9 / 50.8; perspective: 1200px; container-type: inline-size; }
+.flip-card__inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .6s; }
+.flip-card__inner.is-flipped { transform: rotateY(180deg); }
+.flip-card__side { position: absolute; inset: 0; backface-visibility: hidden; }
+.flip-card__side--back { transform: rotateY(180deg); }
+
+/* الخلفية تملأ الكارنيه بالظبط، وزواياه الأربعة منحنية (curve) وش وضهر.
+   قيمة الانحناء بتيجي inline من CardFace بالمليمتر متحولة لنسبة من العرض،
+   وoverflow hidden بيقص الخلفية والعناصر على نفس الانحناء */
+.card-face {
+  position: relative; width: 100%; height: 100%; container-type: inline-size;
+  border-radius: 3.5cqw; background: transparent;
+  border: 0; overflow: hidden;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+.card-face__background { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; display: block; }
+.card-face__design-element { position: absolute; line-height: 1.2; white-space: pre-wrap; overflow-wrap: anywhere; transform-origin: center; }
+.card-face__design-text { display: block; width: 100%; height: 100%; overflow: hidden; }
+.card-face__design-element.is-editable { cursor: move; touch-action: none; user-select: none; }
+.card-face__design-element.is-selected { outline: 2px solid #7c3aed; outline-offset: 1px; }
+.card-face__design-element.is-cropping { outline: 2px dashed #7c3aed; cursor: grab; }
+.card-face__design-element img { pointer-events: none; }
+.card-face__handle { position: absolute; width: 14px; height: 14px; margin: -7px; border-radius: 50%; background: #fff; border: 2px solid #7c3aed; box-shadow: 0 1px 4px rgba(0,0,0,.35); touch-action: none; z-index: 6; }
+.card-face__handle--nw { left: 0; top: 0; cursor: nwse-resize; }
+.card-face__handle--n { left: 50%; top: 0; cursor: ns-resize; }
+.card-face__handle--ne { left: 100%; top: 0; cursor: nesw-resize; }
+.card-face__handle--e { left: 100%; top: 50%; cursor: ew-resize; }
+.card-face__handle--se { left: 100%; top: 100%; cursor: nwse-resize; }
+.card-face__handle--s { left: 50%; top: 100%; cursor: ns-resize; }
+.card-face__handle--sw { left: 0; top: 100%; cursor: nesw-resize; }
+.card-face__handle--w { left: 0; top: 50%; cursor: ew-resize; }
+.card-face__rotate-handle { position: absolute; left: 50%; top: -34px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: #7c3aed; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); cursor: grab; touch-action: none; z-index: 6; }
+.card-face__rotate-handle::after { content: ''; position: absolute; left: 50%; top: 14px; width: 2px; height: 18px; margin-left: -1px; background: #7c3aed; }
+.card-face__guide { position: absolute; background: #e11d8f; z-index: 4; pointer-events: none; }
+.card-face__guide--x { top: 0; bottom: 0; width: 1px; }
+.card-face__guide--y { left: 0; right: 0; height: 1px; }
+.card-face__crop-label { position: absolute; left: 50%; bottom: -26px; transform: translateX(-50%); white-space: nowrap; background: #7c3aed; color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 999px; z-index: 7; }
+
+/* محرر التصميم */
+.card-editor { display: flex; flex-direction: column; gap: .75rem; }
+.card-editor__canvas { width: 100%; aspect-ratio: 88.9 / 50.8; }
+.card-editor__tools { border: 1px solid var(--border); border-radius: 10px; padding: .75rem; display: flex; flex-direction: column; gap: .75rem; }
+.card-editor__row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.card-editor__text-input { flex: 1; min-width: 140px; font-family: inherit; padding: .45rem .6rem; border: 1px solid var(--border); border-radius: 8px; }
+.card-editor__button { font-family: inherit; font-weight: 700; padding: .45rem .8rem; border: 1px solid var(--navy); border-radius: 8px; background: var(--surface); color: var(--navy); cursor: pointer; }
+.card-editor__button:disabled { opacity: .45; cursor: default; }
+.card-editor__button--danger { border-color: #b3261e; color: #b3261e; }
+.card-editor__selected { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; }
+.card-editor__selected label { display: flex; flex-direction: column; gap: .25rem; font-weight: 700; font-size: .85rem; }
+.card-editor__selected input[type='text'], .card-editor__selected label > input:not([type]) { font-family: inherit; padding: .4rem .55rem; border: 1px solid var(--border); border-radius: 8px; }
+.card-editor__check { flex-direction: row !important; align-items: center; padding-bottom: .45rem; }
+.card-editor__hint { margin: 0; color: var(--pending); font-size: .85rem; }
+.card-editor__corner { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; font-weight: 700; font-size: .9rem; }
+.card-editor__corner input[type='range'] { flex: 1; min-width: 160px; }
+.card-editor__corner span { color: var(--pending); font-weight: 600; font-size: .82rem; }
+.card-editor__selected select { font-family: inherit; padding: .4rem .55rem; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+
+.cards-preview { max-width: 640px; width: 100%; align-self: center; }
+.cards-preview__hint { text-align: center; color: var(--pending); margin: .75rem 0 0; }
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--space-3); max-height: 520px; overflow-y: auto; padding: .25rem; }
+
+.cards-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-2); }
+.cards-note { display: flex; gap: .5rem; align-items: center; background: #ececec; border-radius: 8px; padding: .6rem .8rem; margin: 0; font-size: .85rem; font-weight: 600; }
+.cards-count { align-self: center; margin: 0; background: var(--gold-soft); border-radius: 999px; padding: .4rem 1.2rem; font-weight: 700; }
+
+/* منطقة رسم التصدير: بره الشاشة بس مترسمة فعلياً، عشان صور الطلاب
+   والخلفيات تحمل بجد قبل ما نرسمها على canvas ملف المطبعة */
+.cards-print {
+  position: fixed; left: -10000px; top: 0; width: 1050px;
+  visibility: hidden; pointer-events: none;
+}
+.cards-print .card-face { width: 1050px; height: 600px; }
+
+@media (max-width: 991.98px) { .cards-layout { grid-template-columns: 1fr; } }
+
+@media print {
+  /* التصدير PDF جاهز بينزل مباشرة، مفيش طباعة من المتصفح */
+  .cards-print { display: none !important; }
+}
+
+/* بيانات الطالب التلقائية على التصميم */
+.card-face__photo { position: absolute; overflow: hidden; border-radius: 2.2cqw; }
+.card-face__field {
+  position: absolute; display: flex; align-items: center; justify-content: flex-end;
+  font-family: 'Cairo', sans-serif; font-weight: 800; color: #0b2a5b;
+  text-align: right; line-height: 1; overflow: hidden; white-space: nowrap;
+  padding-right: 1.4cqw; box-sizing: border-box;
+}
+.card-face__field > span { display: block; width: 100%; text-align: right; }
+.card-face__qr { position: absolute; display: grid; place-items: center; }
+.card-face__barcode { position: absolute; background: #fff; border-radius: 1.2cqw; padding: .8cqw 1.2cqw; box-sizing: border-box; }
+.card-face__field.is-movable { cursor: grab; }
+.card-face__field.is-selected-field { outline: .35cqw dashed #b8860b; outline-offset: .2cqw; border-radius: 2cqw; }
+.cards-field-control { display: flex; flex-wrap: wrap; align-items: end; gap: .6rem; margin-top: .8rem; padding: .8rem; border: 1px solid var(--border, #ddd); border-radius: .8rem; }
+.cards-field-control label { display: grid; gap: .25rem; font-size: .85rem; }
+.cards-field-control select, .cards-field-control input { padding: .45rem .6rem; border: 1px solid #ccc; border-radius: .5rem; font: inherit; }
+.cards-field-control__arrows { display: flex; gap: .3rem; }
+.cards-field-control__arrows button { width: 2.2rem; height: 2.2rem; border: 1px solid #ccc; border-radius: .5rem; background: #fff; cursor: pointer; font-size: 1rem; }
+
+/* ===== المرحلة التالتة: قلب 3D وزوم معاينة (من غير أي تأثير على الطباعة) ===== */
+.dyn3-card-controls {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .8rem;
+}
+.dyn3-flip-btn {
+  font-family: inherit; font-weight: 800; cursor: pointer;
+  border: 1px solid var(--gold); background: var(--gold-soft); color: var(--navy);
+  border-radius: 10px; padding: .4rem 1.1rem;
+  transition: transform .15s ease, background .15s ease;
+}
+.dyn3-flip-btn:hover { transform: translateY(-1px) rotate(-1deg); }
+.dyn3-flip-btn i { display: inline-block; transition: transform .45s ease; }
+.dyn3-flip-btn:hover i { transform: rotate(-180deg); }
+.dyn3-zoom { display: inline-flex; align-items: center; gap: .45rem; font-weight: 800; }
+.dyn3-zoom button {
+  width: 32px; height: 32px; border-radius: 50%; cursor: pointer;
+  border: 1px solid var(--navy); background: var(--surface); color: var(--navy);
+  display: grid; place-items: center; font-family: inherit;
+}
+.dyn3-zoom button:disabled { opacity: .4; cursor: default; }
+.dyn3-zoom input[type='range'] { width: 130px; accent-color: var(--gold); }
+.dyn3-zoom-value { min-width: 3rem; text-align: center; color: var(--pending); }
+.dyn3-zoom-note { text-align: center; color: var(--pending); font-size: .85rem; font-weight: 600; margin: 0; }
+.dyn3-zoom-wrap {
+  width: 100%; margin: 0 auto;
+  /* مساحة تعويضية فوق وتحت على قد التكبير عشان الكارنيه ما يغطيش اللي حواليه */
+  padding-block: max(0px, calc((var(--dyn3-zoom, 1) - 1) * 28.6%));
+  transition: padding .3s ease;
+}
+.dyn3-zoom-wrap .flip-card { transform: scale(var(--dyn3-zoom, 1)); transition: transform .3s ease; }
+.dyn3-flip-card { filter: drop-shadow(0 16px 28px rgba(20, 40, 75, .25)); }
+.dyn3-flip-card .flip-card__inner { transition: transform .75s cubic-bezier(.3, .7, .3, 1.15); }
+.dyn3-flip-card .flip-card__side { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  .dyn3-flip-card .flip-card__inner, .dyn3-zoom-wrap, .dyn3-zoom-wrap .flip-card,
+  .dyn3-flip-btn, .dyn3-flip-btn i { transition: none !important; }
+  .dyn3-flip-btn:hover, .dyn3-flip-btn:hover i { transform: none !important; }
+}

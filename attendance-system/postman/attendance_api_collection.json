@@ -1,0 +1,623 @@
+{
+	"info": {
+		"_postman_id": "b47fc3ca-attendance-v2",
+		"name": "University Attendance System API (v2)",
+		"description": "Full Postman collection for the University Attendance System Desktop API (Offline Single-Doctor Model). All endpoints require the X-Device-Token header except GET /health.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"auth": {
+		"type": "apikey",
+		"apikey": [
+			{ "key": "key",   "value": "X-Device-Token", "type": "string" },
+			{ "key": "value", "value": "{{device_token}}", "type": "string" },
+			{ "key": "in",    "value": "header", "type": "string" }
+		]
+	},
+	"item": [
+		{
+			"name": "01. Health & Setup",
+			"item": [
+				{
+					"name": "Health Check (Public)",
+					"request": {
+						"auth": { "type": "noauth" },
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/health", "host": ["{{base_url}}"], "path": ["api", "health"] }
+					}
+				},
+				{
+					"name": "Setup Status",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/setup/status", "host": ["{{base_url}}"], "path": ["api", "setup", "status"] }
+					}
+				},
+				{
+					"name": "Initialize Setup (once)",
+					"request": {
+						"method": "POST",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"أ.د. محمد مصطفى\",\n  \"role\": \"doctor\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/setup", "host": ["{{base_url}}"], "path": ["api", "setup"] }
+					}
+				},
+				{
+					"name": "Get My Profile",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/me", "host": ["{{base_url}}"], "path": ["api", "me"] }
+					}
+				},
+				{
+					"name": "Update My Profile",
+					"request": {
+						"method": "PATCH",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"أ.د. محمد مصطفى\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/me", "host": ["{{base_url}}"], "path": ["api", "me"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "02. Academic Terms",
+			"item": [
+				{
+					"name": "List Terms",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/terms", "host": ["{{base_url}}"], "path": ["api", "terms"] }
+					}
+				},
+				{
+					"name": "Create Term",
+					"request": {
+						"method": "POST",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"year\": 2026,\n  \"term_name\": \"خريف 2026\",\n  \"start_date\": \"2026-09-15\",\n  \"end_date\": \"2027-01-31\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/terms", "host": ["{{base_url}}"], "path": ["api", "terms"] }
+					}
+				},
+				{
+					"name": "Get Term",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/terms/{{term_id}}", "host": ["{{base_url}}"], "path": ["api", "terms", "{{term_id}}"] }
+					}
+				},
+				{
+					"name": "Update Term",
+					"request": {
+						"method": "PATCH",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"term_name\": \"خريف 2026 - معدل\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/terms/{{term_id}}", "host": ["{{base_url}}"], "path": ["api", "terms", "{{term_id}}"] }
+					}
+				},
+				{
+					"name": "Make Term Current",
+					"request": {
+						"method": "POST",
+						"url": { "raw": "{{base_url}}/api/terms/{{term_id}}/make-current", "host": ["{{base_url}}"], "path": ["api", "terms", "{{term_id}}", "make-current"] }
+					}
+				},
+				{
+					"name": "Delete Term",
+					"request": {
+						"method": "DELETE",
+						"url": { "raw": "{{base_url}}/api/terms/{{term_id}}", "host": ["{{base_url}}"], "path": ["api", "terms", "{{term_id}}"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "03. Schedule Rules",
+			"item": [
+				{
+					"name": "List Schedule Rules",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/schedule", "host": ["{{base_url}}"], "path": ["api", "schedule"] }
+					}
+				},
+				{
+					"name": "Create Schedule Rule",
+					"request": {
+						"method": "POST",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"offering_id\": \"{{offering_id}}\",\n  \"room_id\": \"{{room_id}}\",\n  \"day_of_week\": \"sun\",\n  \"start_time\": \"09:00\",\n  \"end_time\": \"11:00\",\n  \"session_type\": \"lecture\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/schedule", "host": ["{{base_url}}"], "path": ["api", "schedule"] }
+					}
+				},
+				{
+					"name": "Import Schedule from Excel",
+					"request": {
+						"method": "POST",
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{ "key": "file", "type": "file", "src": "" },
+								{ "key": "dry_run", "value": "0", "type": "text" }
+							]
+						},
+						"url": { "raw": "{{base_url}}/api/schedule/import", "host": ["{{base_url}}"], "path": ["api", "schedule", "import"] }
+					}
+				},
+				{
+					"name": "Get Schedule Rule",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/schedule/{{rule_id}}", "host": ["{{base_url}}"], "path": ["api", "schedule", "{{rule_id}}"] }
+					}
+				},
+				{
+					"name": "Update Schedule Rule",
+					"request": {
+						"method": "PATCH",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"start_time\": \"10:00\",\n  \"end_time\": \"12:00\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/schedule/{{rule_id}}", "host": ["{{base_url}}"], "path": ["api", "schedule", "{{rule_id}}"] }
+					}
+				},
+				{
+					"name": "Delete Schedule Rule",
+					"request": {
+						"method": "DELETE",
+						"url": { "raw": "{{base_url}}/api/schedule/{{rule_id}}", "host": ["{{base_url}}"], "path": ["api", "schedule", "{{rule_id}}"] }
+					}
+				},
+				{
+					"name": "Download Schedule Template",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/imports/templates/schedule", "host": ["{{base_url}}"], "path": ["api", "imports", "templates", "schedule"] }
+					}
+				},
+				{
+					"name": "Download Students Template",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/imports/templates/students", "host": ["{{base_url}}"], "path": ["api", "imports", "templates", "students"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "04. Daily & Weekly View",
+			"item": [
+				{
+					"name": "Today's Sessions",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "{{base_url}}/api/today",
+							"host": ["{{base_url}}"],
+							"path": ["api", "today"],
+							"query": [{ "key": "date", "value": "2026-10-12", "disabled": true }]
+						}
+					}
+				},
+				{
+					"name": "Week View (Sat→Fri)",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "{{base_url}}/api/week",
+							"host": ["{{base_url}}"],
+							"path": ["api", "week"],
+							"query": [{ "key": "start", "value": "2026-10-11", "disabled": true }]
+						}
+					}
+				},
+				{
+					"name": "List Holidays",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/holidays", "host": ["{{base_url}}"], "path": ["api", "holidays"] }
+					}
+				},
+				{
+					"name": "Add Holiday",
+					"request": {
+						"method": "POST",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"إجازة أكتوبر\",\n  \"start_date\": \"2026-10-06\",\n  \"end_date\": \"2026-10-06\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/holidays", "host": ["{{base_url}}"], "path": ["api", "holidays"] }
+					}
+				},
+				{
+					"name": "Delete Holiday",
+					"request": {
+						"method": "DELETE",
+						"url": { "raw": "{{base_url}}/api/holidays/{{holiday_id}}", "host": ["{{base_url}}"], "path": ["api", "holidays", "{{holiday_id}}"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "05. Attendance Sessions",
+			"item": [
+				{
+					"name": "List Sessions",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "{{base_url}}/api/sessions",
+							"host": ["{{base_url}}"],
+							"path": ["api", "sessions"],
+							"query": [
+								{ "key": "course_id", "value": "{{offering_id}}", "disabled": true },
+								{ "key": "date", "value": "2026-10-12", "disabled": true }
+							]
+						}
+					}
+				},
+				{
+					"name": "Get Session",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/sessions/{{session_id}}", "host": ["{{base_url}}"], "path": ["api", "sessions", "{{session_id}}"] }
+					}
+				},
+				{
+					"name": "Open Session",
+					"request": {
+						"method": "POST",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"late_after_minutes\": 15\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/sessions/{{session_id}}/open", "host": ["{{base_url}}"], "path": ["api", "sessions", "{{session_id}}", "open"] }
+					}
+				},
+				{
+					"name": "Scan QR Code",
+					"request": {
+						"method": "POST",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"code\": \"20240001\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/sessions/{{session_id}}/scan", "host": ["{{base_url}}"], "path": ["api", "sessions", "{{session_id}}", "scan"] }
+					}
+				},
+				{
+					"name": "Close Session",
+					"request": {
+						"method": "POST",
+						"url": { "raw": "{{base_url}}/api/sessions/{{session_id}}/close", "host": ["{{base_url}}"], "path": ["api", "sessions", "{{session_id}}", "close"] }
+					}
+				},
+				{
+					"name": "Recent Scans (live feed)",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/sessions/{{session_id}}/recent-scans", "host": ["{{base_url}}"], "path": ["api", "sessions", "{{session_id}}", "recent-scans"] }
+					}
+				},
+				{
+					"name": "Session Records (full roster)",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/sessions/{{session_id}}/records", "host": ["{{base_url}}"], "path": ["api", "sessions", "{{session_id}}", "records"] }
+					}
+				},
+				{
+					"name": "Update Attendance Record (manual)",
+					"request": {
+						"method": "PATCH",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"status\": \"absent\",\n  \"excuse_note\": \"عذر طبي معتمد\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/records/{{record_id}}", "host": ["{{base_url}}"], "path": ["api", "records", "{{record_id}}"] }
+					}
+				},
+				{
+					"name": "Export Session to Excel",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/sessions/{{session_id}}/export", "host": ["{{base_url}}"], "path": ["api", "sessions", "{{session_id}}", "export"] }
+					}
+				},
+				{
+					"name": "Cancel Session",
+					"request": {
+						"method": "POST",
+						"url": { "raw": "{{base_url}}/api/sessions/{{session_id}}/cancel", "host": ["{{base_url}}"], "path": ["api", "sessions", "{{session_id}}", "cancel"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "06. Students",
+			"item": [
+				{
+					"name": "List Students",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "{{base_url}}/api/students",
+							"host": ["{{base_url}}"],
+							"path": ["api", "students"],
+							"query": [
+								{ "key": "search", "value": "أحمد", "disabled": true },
+								{ "key": "department_id", "value": "", "disabled": true }
+							]
+						}
+					}
+				},
+				{
+					"name": "Create Student",
+					"request": {
+						"method": "POST",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"أحمد محمود\",\n  \"university_id\": \"20240001\",\n  \"academic_level\": 3,\n  \"specialization\": \"حاسب\",\n  \"enrollment_status\": \"active\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/students", "host": ["{{base_url}}"], "path": ["api", "students"] }
+					}
+				},
+				{
+					"name": "Import Students from Excel",
+					"request": {
+						"method": "POST",
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{ "key": "file", "type": "file", "src": "" }
+							]
+						},
+						"url": { "raw": "{{base_url}}/api/students/import", "host": ["{{base_url}}"], "path": ["api", "students", "import"] }
+					}
+				},
+				{
+					"name": "Get Student",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/students/{{student_id}}", "host": ["{{base_url}}"], "path": ["api", "students", "{{student_id}}"] }
+					}
+				},
+				{
+					"name": "Update Student",
+					"request": {
+						"method": "PATCH",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"enrollment_status\": \"suspended\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/students/{{student_id}}", "host": ["{{base_url}}"], "path": ["api", "students", "{{student_id}}"] }
+					}
+				},
+				{
+					"name": "Delete Student",
+					"request": {
+						"method": "DELETE",
+						"url": { "raw": "{{base_url}}/api/students/{{student_id}}", "host": ["{{base_url}}"], "path": ["api", "students", "{{student_id}}"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "07. Departments",
+			"item": [
+				{
+					"name": "List Departments",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/departments", "host": ["{{base_url}}"], "path": ["api", "departments"] }
+					}
+				},
+				{
+					"name": "Update Department",
+					"request": {
+						"method": "PATCH",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"تخصص حاسب\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/departments/{{dept_id}}", "host": ["{{base_url}}"], "path": ["api", "departments", "{{dept_id}}"] }
+					}
+				},
+				{
+					"name": "Delete Department",
+					"request": {
+						"method": "DELETE",
+						"url": { "raw": "{{base_url}}/api/departments/{{dept_id}}", "host": ["{{base_url}}"], "path": ["api", "departments", "{{dept_id}}"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "08. Courses & Enrollments",
+			"item": [
+				{
+					"name": "List Courses (Offerings)",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "{{base_url}}/api/courses",
+							"host": ["{{base_url}}"],
+							"path": ["api", "courses"],
+							"query": [{ "key": "term_id", "value": "{{term_id}}", "disabled": true }]
+						}
+					}
+				},
+				{
+					"name": "List Course Students",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/courses/{{offering_id}}/students", "host": ["{{base_url}}"], "path": ["api", "courses", "{{offering_id}}", "students"] }
+					}
+				},
+				{
+					"name": "Manually Enroll Student in Course",
+					"request": {
+						"method": "POST",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"student_id\": \"{{student_id}}\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/courses/{{offering_id}}/students", "host": ["{{base_url}}"], "path": ["api", "courses", "{{offering_id}}", "students"] }
+					}
+				},
+				{
+					"name": "Import Students into Course",
+					"request": {
+						"method": "POST",
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{ "key": "file", "type": "file", "src": "" }
+							]
+						},
+						"url": { "raw": "{{base_url}}/api/courses/{{offering_id}}/students/import", "host": ["{{base_url}}"], "path": ["api", "courses", "{{offering_id}}", "students", "import"] }
+					}
+				},
+				{
+					"name": "Update Enrollment (remove/restore)",
+					"request": {
+						"method": "PATCH",
+						"header": [{ "key": "Content-Type", "value": "application/json" }],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"enrollment_status\": \"removed\"\n}"
+						},
+						"url": { "raw": "{{base_url}}/api/enrollments/{{enrollment_id}}", "host": ["{{base_url}}"], "path": ["api", "enrollments", "{{enrollment_id}}"] }
+					}
+				}
+			]
+		},
+		{
+			"name": "09. Cards & QR",
+			"item": [
+				{
+					"name": "Get Student Card Info",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/students/{{student_id}}/card", "host": ["{{base_url}}"], "path": ["api", "students", "{{student_id}}", "card"] }
+					}
+				},
+				{
+					"name": "Get Student QR SVG",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/students/{{student_id}}/qr.svg", "host": ["{{base_url}}"], "path": ["api", "students", "{{student_id}}", "qr.svg"] }
+					}
+				},
+				{
+					"name": "Print Batch (up to 500)",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "{{base_url}}/api/cards/print-batch",
+							"host": ["{{base_url}}"],
+							"path": ["api", "cards", "print-batch"],
+							"query": [{ "key": "ids", "value": "{{student_id}}", "disabled": false }]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "10. Reports",
+			"item": [
+				{
+					"name": "Course Attendance Report",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/courses/{{offering_id}}/report", "host": ["{{base_url}}"], "path": ["api", "courses", "{{offering_id}}", "report"] }
+					}
+				},
+				{
+					"name": "Export Course Report to Excel",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/courses/{{offering_id}}/report/export", "host": ["{{base_url}}"], "path": ["api", "courses", "{{offering_id}}", "report", "export"] }
+					}
+				},
+				{
+					"name": "Audit Logs",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "{{base_url}}/api/audit-logs",
+							"host": ["{{base_url}}"],
+							"path": ["api", "audit-logs"],
+							"query": [
+								{ "key": "student_id", "value": "{{student_id}}", "disabled": true },
+								{ "key": "session_id", "value": "{{session_id}}", "disabled": true }
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "11. Backup & Restore",
+			"item": [
+				{
+					"name": "Export Backup (SQLite snapshot)",
+					"request": {
+						"method": "GET",
+						"url": { "raw": "{{base_url}}/api/backup/export", "host": ["{{base_url}}"], "path": ["api", "backup", "export"] }
+					}
+				},
+				{
+					"name": "Import / Restore Backup",
+					"request": {
+						"method": "POST",
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{ "key": "file", "type": "file", "src": "" }
+							]
+						},
+						"url": { "raw": "{{base_url}}/api/backup/import", "host": ["{{base_url}}"], "path": ["api", "backup", "import"] }
+					}
+				}
+			]
+		}
+	],
+	"variable": [
+		{ "key": "base_url",       "value": "http://127.0.0.1:8000" },
+		{ "key": "device_token",   "value": "" },
+		{ "key": "session_id",     "value": "" },
+		{ "key": "term_id",        "value": "" },
+		{ "key": "offering_id",    "value": "" },
+		{ "key": "student_id",     "value": "" },
+		{ "key": "rule_id",        "value": "" },
+		{ "key": "record_id",      "value": "" },
+		{ "key": "enrollment_id",  "value": "" },
+		{ "key": "dept_id",        "value": "" },
+		{ "key": "holiday_id",     "value": "" }
+	]
+}

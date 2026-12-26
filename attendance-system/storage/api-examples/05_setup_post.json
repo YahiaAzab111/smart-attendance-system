@@ -1,0 +1,21 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "http:\/\/127.0.0.1:8000\/api\/setup",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": {
+            "name": "أ.د. محمد مصطفى",
+            "role": "doctor"
+        }
+    },
+    "response": {
+        "status": 409,
+        "body": {
+            "message": "النظام اتعمله إعداد قبل كده ومينفعش يتعاد.",
+            "code": "ALREADY_SETUP"
+        }
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "\/api\/schedule\/import",
+        "body": {
+            "dry_run": 1,
+            "file": "schedule.xlsx"
+        }
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "has_errors": false,
+            "dry_run": true,
+            "message": "تم فحص الملف بنجاح بدون أخطاء، وجاهز للاستيراد الفعلي.",
+            "slots_count": 1,
+            "total_rows": 1,
+            "warnings": [
+                "السطر 2: هيتم إضافة مادة جديدة 'خوارزميات'.",
+                "السطر 2: هيتم إضافة قاعة جديدة 'مدرج 2'."
+            ],
+            "errors": []
+        }
+    }
+}

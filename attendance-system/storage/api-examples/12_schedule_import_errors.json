@@ -1,0 +1,21 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "\/api\/schedule\/import",
+        "body": {
+            "file": "schedule_bad.xlsx"
+        }
+    },
+    "response": {
+        "status": 422,
+        "body": {
+            "has_errors": true,
+            "message": "الملف فيه أخطاء، اتأكد من تصليحها الأول.",
+            "errors": [
+                "السطر 2: اسم المادة أو كود المادة مطلوب."
+            ],
+            "warnings": [],
+            "total_rows": 1
+        }
+    }
+}

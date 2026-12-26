@@ -1,0 +1,25 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "http:\/\/127.0.0.1:8000\/api\/students\/0a1ebdd2-ea29-4287-9c44-949df3d83ee4\/card",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": null
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "data": {
+                "student_id": "0a1ebdd2-ea29-4287-9c44-949df3d83ee4",
+                "name": "أحمد محمود",
+                "university_id": "20240001",
+                "academic_level": 2,
+                "academic_level_arabic": "الفرقة الثانية",
+                "specialization": "حاسبات",
+                "qr_content": "20240001"
+            }
+        }
+    }
+}

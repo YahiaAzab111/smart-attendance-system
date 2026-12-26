@@ -1,0 +1,31 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "http:\/\/127.0.0.1:8000\/api\/sessions\/39639ad3-f647-474d-aaa6-563ced56496e\/open",
+        "headers": {
+            "Accept": "application\/json",
+            "X-Device-Token": "2ef62e20facfb927cddd1b73b0d876ce9f53d6a4a9ee9e0652b3d4c53965144d"
+        },
+        "body": {
+            "late_after_minutes": 15
+        }
+    },
+    "response": {
+        "status": 200,
+        "body": {
+            "message": "تم فتح الجلسة وبدأ تسجيل الحضور بنجاح.",
+            "session": {
+                "id": "39639ad3-f647-474d-aaa6-563ced56496e",
+                "schedule_id": "9b252e30-45d1-4ce7-9cd4-63388d7fbb9d",
+                "date": "2026-09-20",
+                "status": "open",
+                "opened_at": "2026-11-20T15:53:38.000000Z",
+                "closed_at": null,
+                "late_after_minutes": 15,
+                "created_at": "2026-11-20T15:40:33.000000Z",
+                "updated_at": "2026-11-20T15:53:38.000000Z",
+                "deleted_at": null
+            }
+        }
+    }
+}

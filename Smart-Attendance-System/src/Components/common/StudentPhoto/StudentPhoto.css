@@ -1,0 +1,18 @@
+.student-photo {
+  border-radius: 50%;
+  object-fit: cover;
+  flex: 0 0 auto;
+  background: #e8e2d4;
+}
+.student-photo--placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #8a7f63;
+  font-size: 1.1rem;
+}
+.student-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}

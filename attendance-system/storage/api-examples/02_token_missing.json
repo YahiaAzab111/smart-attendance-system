@@ -1,0 +1,17 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "http:\/\/127.0.0.1:8000\/api\/setup\/status",
+        "headers": {
+            "Accept": "application\/json"
+        },
+        "body": null
+    },
+    "response": {
+        "status": 401,
+        "body": {
+            "message": "التوكن مش صح.",
+            "code": "DEVICE_TOKEN_INVALID"
+        }
+    }
+}
