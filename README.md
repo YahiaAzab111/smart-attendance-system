@@ -154,6 +154,29 @@ npm run dist:win
 
 ---
 
+## 👥 فريق المشروع — Team **Scanvengers** 🦸
+
+<div align="center">
+
+[![Team](https://img.shields.io/badge/🦸_Team-Scanvengers-0a2547?style=for-the-badge&labelColor=f5c542)](https://github.com/YahiaAzab111/smart-attendance-system)
+[![Members](https://img.shields.io/badge/Members-7-0f9d6e?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
+
+**سبعة أبطال، مشروع تخرج واحد، وهدف واحد: حضور من غير ورق** 🪪🔫✅
+
+</div>
+
+| # | الاسم — Name | الدور — Role |
+|---|---|---|
+| 1 | _يُضاف الاسم_ | _يُحدد لاحقًا_ |
+| 2 | _يُضاف الاسم_ | _يُحدد لاحقًا_ |
+| 3 | _يُضاف الاسم_ | _يُحدد لاحقًا_ |
+| 4 | _يُضاف الاسم_ | _يُحدد لاحقًا_ |
+| 5 | _يُضاف الاسم_ | _يُحدد لاحقًا_ |
+| 6 | _يُضاف الاسم_ | _يُحدد لاحقًا_ |
+| 7 | _يُضاف الاسم_ | _يُحدد لاحقًا_ |
+
+---
+
 ## 🔒 الخصوصية — Privacy
 
 - ✅ البيانات كلها **محلية** على جهاز المستخدم (SQLite في مجلد بيانات التطبيق)، ولا تُرسل لأي خادم.
