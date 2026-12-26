@@ -1,3 +1,55 @@
+## 🌟 من هنا بدأت الحكاية — Where the Story Begins 🚀
+
+<div align="center">
+
+<img src="assets/celebration.svg" alt="من هنا بدأت الحكاية — Where the Story Begins — Team Scanvengers" width="100%"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=F5C542&center=true&vCenter=true&width=780&lines=Scan+the+card.+Mark+present.+Done.;Built+by+Team+Scanvengers;Faculty+of+Science+%E2%80%94+Zagazig+University;Fourth+Year+%E2%80%A2+Graduation+Project" alt="Scan the card. Mark present. Done. — Built by Team Scanvengers" />
+
+<br/>
+
+[![Zagazig University](https://img.shields.io/badge/🏛️_Zagazig-University-0a2547?style=for-the-badge&labelColor=f5c542)](https://github.com/YahiaAzab111/smart-attendance-system)
+[![Faculty of Science](https://img.shields.io/badge/🔬_Faculty_of-Science-0f9d6e?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
+[![Special Computer Science](https://img.shields.io/badge/💻_Special-Computer_Science-0078D6?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
+
+[![Fourth Year](https://img.shields.io/badge/🎓_Fourth-Year-f5c542?style=for-the-badge&labelColor=0a2547)](https://github.com/YahiaAzab111/smart-attendance-system)
+[![Graduation Project](https://img.shields.io/badge/🚀_Graduation-Project-7b2ff7?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
+[![Supervised by Dr. Rehab El-Sawah](https://img.shields.io/badge/👩‍🏫_Supervised_by-Dr._Rehab_El--Sawah-c2185b?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
+
+### ✨ سبعة طلاب… فكرة واحدة… وحلم بيتحول لحقيقة ✨
+
+</div>
+
+| 🏫 | التفاصيل — Details |
+|---|---|
+| 🏛️ **الجامعة — University** | **جامعة الزقازيق — Zagazig University** |
+| 🔬 **الكلية — Faculty** | **كلية العلوم — Faculty of Science** |
+| 💻 **القسم — Department** | **حاسب خاص — Special Computer Science** |
+| 🎓 **الفرقة — Year** | **الفرقة الرابعة — Fourth Year** |
+| 🚀 **المشروع — Project** | **مشروع تخرج — Graduation Project** |
+| 👩‍🏫 **الإشراف — Supervision** | **تحت إشراف د. رحاب السواح — Supervised by Dr. Rehab El-Sawah** |
+
+> 💪 **إحنا ما عملناش مجرد برنامج حضور… إحنا بنينا حل حقيقي لمشكلة حقيقية.**
+>
+> من قاعات **كلية العلوم بجامعة الزقازيق**، ومن تعب وسهر وتجربة ورا تجربة، اتولد نظام بيحوّل الحضور من ورق وزحمة ووقت ضايع… إلى **اسكان واحد، في ثانية واحدة، وخلاص** ✅
+>
+> كل سطر كود في المشروع ده وراه إصرار، وكل خطأ اتصلّح كان خطوة لقدّام، وكل فكرة اتولدت من فريق مؤمن إن **التخرج مش نهاية الطريق… التخرج هو بداية الانطلاق** 🚀🎓
+
+<div align="center">
+
+### 🔥 *We didn't just build an attendance system — we built proof of what we can do.* 🔥
+
+**From the Faculty of Science, Zagazig University, to the real world:**
+**one scan, one second, zero paper — and a future we're just getting started on.** 🌍✨
+
+**Team Scanvengers 🦸 — سبعة أبطال، مشروع واحد، وطموح ما يعرفش حدود** 💛
+
+</div>
+
+---
+
 <div align="center">
 
 <img src="assets/banner.svg" alt="Smart Attendance System — نظام الحضور الجامعي الذكي" width="100%"/>
@@ -178,54 +230,6 @@ npm run dist:win
 <div align="center">
 
 **تحت إشراف د. رحاب السواح — Supervised by Dr. Rehab El-Sawah** 🎓
-
-</div>
-
----
-
-## 🌟 من هنا بدأت الحكاية — Where the Story Begins 🚀
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=F5C542&center=true&vCenter=true&width=780&lines=Scan+the+card.+Mark+present.+Done.;Built+by+Team+Scanvengers;Faculty+of+Science+%E2%80%94+Zagazig+University;Fourth+Year+%E2%80%A2+Graduation+Project" alt="Scan the card. Mark present. Done. — Built by Team Scanvengers" />
-
-<br/>
-
-[![Zagazig University](https://img.shields.io/badge/🏛️_Zagazig-University-0a2547?style=for-the-badge&labelColor=f5c542)](https://github.com/YahiaAzab111/smart-attendance-system)
-[![Faculty of Science](https://img.shields.io/badge/🔬_Faculty_of-Science-0f9d6e?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
-[![Special Computer Science](https://img.shields.io/badge/💻_Special-Computer_Science-0078D6?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
-
-[![Fourth Year](https://img.shields.io/badge/🎓_Fourth-Year-f5c542?style=for-the-badge&labelColor=0a2547)](https://github.com/YahiaAzab111/smart-attendance-system)
-[![Graduation Project](https://img.shields.io/badge/🚀_Graduation-Project-7b2ff7?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
-[![Supervised by Dr. Rehab El-Sawah](https://img.shields.io/badge/👩‍🏫_Supervised_by-Dr._Rehab_El--Sawah-c2185b?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
-
-### ✨ سبعة طلاب… فكرة واحدة… وحلم بيتحول لحقيقة ✨
-
-</div>
-
-| 🏫 | التفاصيل — Details |
-|---|---|
-| 🏛️ **الجامعة — University** | **جامعة الزقازيق — Zagazig University** |
-| 🔬 **الكلية — Faculty** | **كلية العلوم — Faculty of Science** |
-| 💻 **القسم — Department** | **حاسب خاص — Special Computer Science** |
-| 🎓 **الفرقة — Year** | **الفرقة الرابعة — Fourth Year** |
-| 🚀 **المشروع — Project** | **مشروع تخرج — Graduation Project** |
-| 👩‍🏫 **الإشراف — Supervision** | **تحت إشراف د. رحاب السواح — Supervised by Dr. Rehab El-Sawah** |
-
-> 💪 **إحنا ما عملناش مجرد برنامج حضور… إحنا بنينا حل حقيقي لمشكلة حقيقية.**
->
-> من قاعات **كلية العلوم بجامعة الزقازيق**، ومن تعب وسهر وتجربة ورا تجربة، اتولد نظام بيحوّل الحضور من ورق وزحمة ووقت ضايع… إلى **اسكان واحد، في ثانية واحدة، وخلاص** ✅
->
-> كل سطر كود في المشروع ده وراه إصرار، وكل خطأ اتصلّح كان خطوة لقدّام، وكل فكرة اتولدت من فريق مؤمن إن **التخرج مش نهاية الطريق… التخرج هو بداية الانطلاق** 🚀🎓
-
-<div align="center">
-
-### 🔥 *We didn't just build an attendance system — we built proof of what we can do.* 🔥
-
-**From the Faculty of Science, Zagazig University, to the real world:**
-**one scan, one second, zero paper — and a future we're just getting started on.** 🌍✨
-
-**Team Scanvengers 🦸 — سبعة أبطال، مشروع واحد، وطموح ما يعرفش حدود** 💛
 
 </div>
 
