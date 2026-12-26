@@ -210,29 +210,37 @@ npm run dist:win
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=F5C542&center=true&vCenter=true&width=780&lines=Seven+heroes.+One+mission.;No+more+paper+attendance.;Built+with+passion+in+Zagazig." alt="Seven heroes. One mission." />
+
+<br/>
+
 [![Team](https://img.shields.io/badge/🦸_Team-Scanvengers-0a2547?style=for-the-badge&labelColor=f5c542)](https://github.com/YahiaAzab111/smart-attendance-system)
 [![Members](https://img.shields.io/badge/Members-7-0f9d6e?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
+[![Mission](https://img.shields.io/badge/Mission-Zero_Paper_Attendance-c2185b?style=for-the-badge)](https://github.com/YahiaAzab111/smart-attendance-system)
 
-**سبعة أبطال، مشروع تخرج واحد، وهدف واحد: حضور من غير ورق** 🪪🔫✅
+### 🦸 **سبعة أبطال، مشروع تخرج واحد، وهدف واحد: حضور من غير ورق** 🪪🔫✅
+
+*كل واحد فينا كان قطعة في الصورة الكبيرة… ولما اتجمعنا، الصورة اكتملت* ✨
 
 </div>
 
-| # | الاسم — Name | الدور — Role |
-|---|---|---|
-| 1 | Yahia Azab | Backend, Testing & AI |
-| 2 | Nour Ghaly | Backend, Testing & AI |
-| 3 | Mariam Amer | Database |
-| 4 | Alaa Salah El-Din | Frontend |
-| 5 | Samaa Ashraf | Data Analysis & AI |
-| 6 | Nourhan Youssef | UI/UX |
-| 7 | Rokaya Abdel Tawab | Frontend |
+| # | الاسم — Name | الدور — Role | GitHub |
+|:---:|---|---|:---:|
+| 1 | **Yahia Azab** | ⚙️ Backend, Testing & AI | [![GitHub](https://img.shields.io/badge/GitHub-YahiaAzab111-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YahiaAzab111) |
+| 2 | **Nour Ghaly** | ⚙️ Backend, Testing & AI | _يُضاف لاحقًا_ |
+| 3 | **Mariam Amer** | 🗄️ Database | _يُضاف لاحقًا_ |
+| 4 | **Alaa Salah El-Din** | 🎨 Frontend | _يُضاف لاحقًا_ |
+| 5 | **Samaa Ashraf** | 📊 Data Analysis & AI | _يُضاف لاحقًا_ |
+| 6 | **Nourhan Youssef** | 🖌️ UI/UX | _يُضاف لاحقًا_ |
+| 7 | **Rokaya Abdel Tawab** | 🎨 Frontend | _يُضاف لاحقًا_ |
 
 <div align="center">
 
 **تحت إشراف د. رحاب السواح — Supervised by Dr. Rehab El-Sawah** 🎓
 
-</div>
+💛 *من كلية العلوم بجامعة الزقازيق… دي مش نهاية الحكاية، دي أولها* 🚀
 
+</div>
 ---
 
 ## 🔒 الخصوصية — Privacy
