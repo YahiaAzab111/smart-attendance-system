@@ -167,13 +167,13 @@ npm run dist:win
 
 | # | الاسم — Name | الدور — Role |
 |---|---|---|
-| 1 | Nour Ghaly | _يُحدد لاحقًا_ |
-| 2 | Yahia Azab | _يُحدد لاحقًا_ |
+| 1 | Yahia Azab | _يُحدد لاحقًا_ |
+| 2 | Nour Ghaly | _يُحدد لاحقًا_ |
 | 3 | Mariam Amer | _يُحدد لاحقًا_ |
 | 4 | Alaa Salah El-Din | _يُحدد لاحقًا_ |
 | 5 | Samaa Ashraf | _يُحدد لاحقًا_ |
 | 6 | Nourhan Youssef | _يُحدد لاحقًا_ |
-| 7 | Ruqayya Abdel Tawab | _يُحدد لاحقًا_ |
+| 7 | Rokaya Abdel Tawab | _يُحدد لاحقًا_ |
 
 ---
 
