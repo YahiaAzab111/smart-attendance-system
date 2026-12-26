@@ -167,8 +167,8 @@ npm run dist:win
 
 | # | الاسم — Name | الدور — Role |
 |---|---|---|
-| 1 | Yahia Azab | Backend & Testing |
-| 2 | Nour Ghaly | Backend & Testing |
+| 1 | Yahia Azab | Backend, Testing & AI |
+| 2 | Nour Ghaly | Backend, Testing & AI |
 | 3 | Mariam Amer | Database |
 | 4 | Alaa Salah El-Din | Frontend |
 | 5 | Samaa Ashraf | Data Analysis & AI |
