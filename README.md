@@ -171,7 +171,7 @@ npm run dist:win
 | 2 | Nour Ghaly | Backend & Testing |
 | 3 | Mariam Amer | Database |
 | 4 | Alaa Salah El-Din | Frontend |
-| 5 | Samaa Ashraf | Data Analysis |
+| 5 | Samaa Ashraf | Data Analysis & AI |
 | 6 | Nourhan Youssef | UI/UX |
 | 7 | Rokaya Abdel Tawab | Frontend |
 
